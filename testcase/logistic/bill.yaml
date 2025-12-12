@@ -1,0 +1,19 @@
+- baseInfo:
+    api_name: 获取应付对账单详情及运费
+    url: /api/order/pc/cost/receiveCost/create/bill
+    method: post
+    header:
+      Content-Type: application/json;charset=UTF-8
+    cookies:
+      ${get_extract_data(access_token_cookie)}
+  testCase:
+    - case_name: 获取应付对账单详情及运费
+      json:
+          billName: 对账
+          dataType: 2
+          costBillStatus: 1
+          dataValue: ${get_extract_data(scheduleNo)}
+          ids:
+            - "1676840753024704514"
+      validation:
+        - contains: {message: "操作成功"}

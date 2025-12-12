@@ -1,0 +1,26 @@
+- baseInfo:
+    api_name: 物流公司调度派车
+    url: /api/order/pc/logisticsOrder/handCapacityDispatch
+    method: post
+    header:
+      Content-Type: application/json;charset=UTF-8
+    cookies:
+      ${get_extract_data(access_token_cookie)}
+  testCase:
+    - case_name: 物流公司调度派车
+      json:
+        - logisticsOrderId: ${get_extract_data(logisticsOrderId)}
+          dispatchNum: 50
+          carrierId: 1661558222301904898
+          carrierName: 长凡贸易有限公司
+          driverId: 1661573945107611649
+          driverName: 李斯
+          driverPhone: 15810108888
+          vehicleId: 1661574934279684098
+          vehicleNo: 川 AL6826
+          vehicleColor: 2
+          vehicleDistinguishNo: AL6826
+          vehicleType: 1657997625979293698
+          vehicleTypeName: 自卸车
+      validation:
+        - contains: {"message": "操作成功"}

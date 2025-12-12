@@ -1,0 +1,26 @@
+- baseInfo:
+    api_name: SRM系统推送运量出库信息
+    url: /rpc/srm/inventory
+    method: post
+    header:
+      Content-Type: application/json;charset=UTF-8
+    cookies:
+      ${get_extract_data(access_token_cookie)}
+  testCase:
+    - case_name: SRM系统推送运量出库信息
+      json:
+        scheduleNo: DDU202307141437136374
+        actionTime: "2023-07-14 14:29:15"
+        boxSpec: 40 尺寸
+        containerNo: AJ-YJ-20-0006
+        vehicleNo: 晋 WC6799
+        wareHouseName: 原料生产基地
+        wareHouseAddr: 翠屏长江之源
+        weightNo: 3567890
+        materialList:
+          - materialCode: 202306281022
+            materialName: 高粱
+            materialUnit: KG
+            materialNum: 150.125
+      validation:
+        - contains: {message: "操作成功"}

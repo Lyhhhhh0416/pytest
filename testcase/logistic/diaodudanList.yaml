@@ -1,0 +1,20 @@
+- baseInfo:
+    api_name: 获取调度单页面列表数据
+    url: /api/order/pc/schedule/findPage
+    method: post
+    header:
+      Content-Type: application/json;charset=UTF-8
+    cookies:
+      ${get_extract_data(access_token_cookie)}
+  testCase:
+    - case_name: 获取调度单页面列表数据
+      json:
+        current: 1,
+        size: 20,
+        scheduleMapStatus: 1,
+        dataType: 2,
+        dataValue: ${get_extract_data(scheduleNo)}
+      validation:
+        - contains: {"message": "操作成功"}
+      extract:
+        scheduleNo: $.scheduleNo

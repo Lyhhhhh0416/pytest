@@ -1,0 +1,18 @@
+- baseInfo:
+    api_name: 物流公司拆分订单
+    url: /api/order/pc/logisticsOrder/handSplitOrder
+    method: post
+    header:
+      Content-Type: application/json;charset=UTF-8
+    cookies:
+      ${get_extract_data(access_token_cookie)}
+  testCase:
+    - case_name: 物流公司拆分订单
+      json:
+        list:
+          - itemId: 1679423155475509250
+            itemNum: 100
+            splitNum: 50
+        logisticsOrderId: ${get_extract_data(logisticsOrderId)}
+      validation:
+        - contains: {"message": "操作成功"}

@@ -1,0 +1,761 @@
+INFO - 2025-12-03 16:38:11,649 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 16:38:11,651 - test_login.py:22 -[test_login:test_case01] - 获取到接口的地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 16:38:11,651 - test_login.py:25 -[test_login:test_case01] - 获取到接口的请求方法：post
+INFO - 2025-12-03 16:38:11,651 - test_login.py:30 -[test_login:test_case01] - 获取到接口的请求参数：{'user_name': 'test01', 'passwd': 'admin123'}
+INFO - 2025-12-03 16:38:11,661 - test_login.py:35 -[test_login:test_case01] - 获取到接口的实际返回值：{'error_code': None, 'msg': '登录成功', 'msg_code': 200, 'orgId': '4140913758110176843', 'token': '2ca9a49cbCfCB23ef6bb5EADcc4ba', 'userId': '2372400922295380169'}
+INFO - 2025-12-03 16:38:11,674 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 21:38:10,737 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:38:10,738 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:38:10,738 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:38:10,738 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:38:10,738 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:38:10,738 - sendRequests.py:58 -[sendRequests:run_main] - cookies：hjsksksjj17272
+INFO - 2025-12-03 21:38:10,738 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:39:02,750 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:39:02,750 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:39:02,750 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:39:02,750 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:39:02,750 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:39:02,750 - sendRequests.py:58 -[sendRequests:run_main] - cookies：hjsksksjj17272
+INFO - 2025-12-03 21:39:02,751 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:39:48,341 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:39:48,341 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:39:48,341 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:39:48,342 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:39:48,342 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:39:48,342 - sendRequests.py:58 -[sendRequests:run_main] - cookies：hjsksksjj17272
+INFO - 2025-12-03 21:39:48,342 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:39:51,002 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:39:51,003 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:39:51,003 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:39:51,003 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:39:51,003 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:39:51,003 - sendRequests.py:58 -[sendRequests:run_main] - cookies：hjsksksjj17272
+INFO - 2025-12-03 21:39:51,003 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:44:20,318 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:44:20,318 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:44:20,318 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:44:20,318 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:44:20,318 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:44:20,319 - sendRequests.py:58 -[sendRequests:run_main] - cookies：hjsksksjj17272
+INFO - 2025-12-03 21:44:20,319 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:44:31,199 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:44:31,199 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:44:31,199 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:44:31,199 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:44:31,199 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:44:31,199 - sendRequests.py:58 -[sendRequests:run_main] - cookies：hjsksksjj17272
+INFO - 2025-12-03 21:44:31,199 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:47:23,407 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:47:23,407 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:47:23,408 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:47:23,408 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:47:23,408 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:47:23,408 - sendRequests.py:58 -[sendRequests:run_main] - cookies：hjsksksjj17272
+INFO - 2025-12-03 21:47:23,408 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:47:56,407 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:47:56,407 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:47:56,407 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:47:56,407 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:47:56,407 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:47:56,407 - sendRequests.py:58 -[sendRequests:run_main] - cookies：hjsksksjj17272
+INFO - 2025-12-03 21:47:56,408 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:49:04,685 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:49:04,686 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:49:04,686 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:49:04,686 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:49:04,686 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:49:04,686 - sendRequests.py:58 -[sendRequests:run_main] - cookies：hjsksksjj17272
+INFO - 2025-12-03 21:49:04,686 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:49:33,319 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:49:33,319 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:49:33,319 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:49:33,319 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:49:33,319 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:49:33,319 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:49:33,319 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:49:33,338 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc2OTc3MywianRpIjoiYzlhMGQ1YTAtNGZiZi00NjZjLWIxMDMtYmIzNmUxNmYzYmEwIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc2OTc3MywiZXhwIjoxNzY0NzcwNjczfQ.fNzFUDSgXfLR6ipeqWYAw99_AnTShHb0c9ZylbnkPhA'}}
+INFO - 2025-12-03 21:49:33,338 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：<Response [200]>
+INFO - 2025-12-03 21:49:33,338 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:49:33,338 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:49:33,338 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:49:33,338 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 21:49:33,338 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:49:33,338 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:49:33,338 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:49:33,345 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：<Response [200]>
+INFO - 2025-12-03 21:50:34,442 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:50:34,443 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:50:34,443 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:50:34,443 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:50:34,443 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:50:34,443 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:50:34,443 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:50:34,452 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc2OTgzNCwianRpIjoiOTFjZGM3NGMtNTE4NS00MTgxLThhODUtYWE1N2Q5NTlhYTY5IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc2OTgzNCwiZXhwIjoxNzY0NzcwNzM0fQ.1HBtbdc0ctu-rPYxHg3FZQvvy6T0YUs2wKNA4qNXxl4'}}
+INFO - 2025-12-03 21:50:34,453 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：<Response [200]>
+INFO - 2025-12-03 21:50:34,453 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:50:34,453 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:50:34,453 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:50:34,453 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 21:50:34,454 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:50:34,454 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:50:34,454 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:50:34,459 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：<Response [200]>
+INFO - 2025-12-03 21:52:16,832 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:52:16,832 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:52:16,832 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:52:16,832 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:52:16,832 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:52:16,832 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:52:16,832 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:52:16,845 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc2OTkzNiwianRpIjoiYmZkNThjZTctNjAwMC00NWRlLWEzNGMtNzlmMjgxZDg1MmI4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc2OTkzNiwiZXhwIjoxNzY0NzcwODM2fQ.NypejddWjaSms6jJHpNh6ft0lPCnSECn3PRk0LkrXrY'}}
+INFO - 2025-12-03 21:52:16,845 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"2f63687dAc5D38094BffEDABFCC26","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 21:52:16,845 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：/dar/user/login
+INFO - 2025-12-03 21:52:16,845 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:52:16,845 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:52:16,845 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 21:52:16,845 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:52:16,845 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:52:16,846 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:52:16,852 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 21:53:38,690 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 21:53:38,690 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:53:38,690 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:53:38,690 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:53:38,690 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:53:38,690 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:53:38,690 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:53:38,700 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDAxOCwianRpIjoiOWJmMmJkZmYtMWI1My00MWE2LTg2MjEtY2NmMTFlZjc4NGNkIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDAxOCwiZXhwIjoxNzY0NzcwOTE4fQ.iKJRAa9po9LvizfrBhXOeHOlaNlI48qWzRf5aTtDpRo'}}
+INFO - 2025-12-03 21:53:38,700 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"ad3498B15FBe7Aea0a2eA1eC08f7F","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 21:53:38,700 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 21:53:38,700 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:53:38,700 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:53:38,700 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 21:53:38,700 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:53:38,701 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:53:38,701 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:53:38,707 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 21:57:58,720 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 21:57:58,720 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:57:58,720 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:57:58,721 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:57:58,721 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:57:58,721 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:57:58,721 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:57:58,731 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDI3OCwianRpIjoiZDdhZmNiODktNmMxYS00ZTVkLTlhYjYtOTM2YzA5MmM1NzlkIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDI3OCwiZXhwIjoxNzY0NzcxMTc4fQ.ZeAVdpQ0aShl6U3k7SyfyCNdDe7XtTobci71C57wbl4'}}
+INFO - 2025-12-03 21:57:58,731 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"e562fFf811cEd4B3E87Def8De3d41","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 21:57:58,731 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 21:57:58,731 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:57:58,731 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:57:58,731 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 21:57:58,731 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:57:58,731 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:57:58,731 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:57:58,737 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 21:58:38,231 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 21:58:38,232 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:58:38,232 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:58:38,232 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:58:38,232 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:58:38,232 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:58:38,232 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:58:38,242 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDMxOCwianRpIjoiNDcwZmI5NTgtMmMxNS00OTQ2LWIyZGEtMWVjZDU4MDMwNGI1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDMxOCwiZXhwIjoxNzY0NzcxMjE4fQ.IX1nAAjyLgnLXEb3iZaiXda0V098P0OGFe1dsZ9UY-o'}}
+INFO - 2025-12-03 21:58:38,242 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"Ad02C9de3F5Bbb2D298AdFEF2bAEB","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 21:58:38,242 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 21:58:38,242 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:58:38,242 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:58:38,242 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 21:58:38,242 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:58:38,242 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:58:38,242 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:58:38,247 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 21:59:37,685 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 21:59:37,685 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:59:37,686 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:59:37,686 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 21:59:37,686 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:59:37,686 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:59:37,686 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:59:37,695 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDM3NywianRpIjoiNTdlMGU4ZDItNzVmZS00ZGQ5LTgyYzEtZTA1ZjgwMmM3ZjViIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDM3NywiZXhwIjoxNzY0NzcxMjc3fQ.2vZywJmejGqMGF9frtDc_z3tlpU_4GrHKEJjSWYvuSE'}}
+INFO - 2025-12-03 21:59:37,696 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"d0AfFfF69CE5A43CEd45eaEEb65a2","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 21:59:37,696 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 21:59:37,696 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 21:59:37,696 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 21:59:37,696 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 21:59:37,696 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 21:59:37,696 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 21:59:37,696 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 21:59:37,702 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:00:01,428 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:00:01,432 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:00:01,432 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:00:01,432 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:00:01,432 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:00:01,432 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:00:01,432 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:00:01,432 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:00:01,441 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDQwMSwianRpIjoiMzI0NWMwNGYtZjQ4Mi00YTRjLWIwZWQtMDQ5NzBlOWJjZGU0IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDQwMSwiZXhwIjoxNzY0NzcxMzAxfQ.4VwwUBzvyOv7Z61Pzh6-gkCNR8EUAYevNNQXjEB3VyY'}}
+INFO - 2025-12-03 22:00:01,442 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"3D81DA50EB2E02AC45C36DFEb6ad2","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:00:01,442 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:00:01,442 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:00:01,442 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:00:01,442 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:00:01,442 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:00:01,442 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:00:01,442 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:00:01,448 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:00:01,450 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:01:54,231 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:01:54,234 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:01:54,234 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:01:54,234 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:01:54,234 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:01:54,235 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:01:54,235 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:01:54,235 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:01:54,244 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDUxNCwianRpIjoiOTAzODIxOWItMWE2MC00OTg1LWE5MTEtYTEzZWIzZjJmY2ZmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDUxNCwiZXhwIjoxNzY0NzcxNDE0fQ.r_pBNuxNq3ROaHllfpzI7YnjgL5hB25nqvbLfri7U1M'}}
+INFO - 2025-12-03 22:01:54,244 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"64FB0B3d6Aa1F9393BcD46fbbeACd","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:01:54,244 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:01:54,244 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:01:54,245 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:01:54,245 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:01:54,245 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:01:54,245 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:01:54,245 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:01:54,251 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:01:54,253 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:03:02,725 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:03:02,728 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:03:02,728 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:03:02,728 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:03:02,728 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:03:02,728 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:03:02,728 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:03:02,728 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:03:02,740 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDU4MiwianRpIjoiZjY1NzUzMDQtN2Q2OC00ZGY5LTk1OWItZWY5NTQzZDQ5MmExIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDU4MiwiZXhwIjoxNzY0NzcxNDgyfQ.rZYWWHUu94iWocOJ2_cKySU9D1fDlEmnU8gBJymXYi4'}}
+INFO - 2025-12-03 22:03:02,740 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"Ca6a4F03fafA2fcBB9FbFe5ACf2C6","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:03:02,740 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:03:02,740 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:03:02,740 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:03:02,740 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:03:02,741 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:03:02,741 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:03:02,741 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:03:02,747 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:03:02,749 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:03:57,659 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:03:57,661 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:03:57,661 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:03:57,661 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:03:57,661 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:03:57,662 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:03:57,662 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:03:57,662 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:03:57,671 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDYzNywianRpIjoiM2ZiMGI3ODgtZWJiMC00MWQ1LWI1ZTQtOGU1ZDI5NGYyY2IwIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDYzNywiZXhwIjoxNzY0NzcxNTM3fQ.RHn2lWxPbxth9ZzJZdh4RFmFf9me-ExC2f5dW8WVWiQ'}}
+INFO - 2025-12-03 22:03:57,671 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"e60Ba6fCFFfaa9f669923aAE3a1ED","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:03:57,671 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:03:57,671 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:03:57,671 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:03:57,671 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:03:57,672 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:03:57,672 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:03:57,672 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:03:57,677 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:03:57,682 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:03:57,683 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:03:57,683 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:03:57,683 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:03:57,683 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:03:57,683 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:03:57,683 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:03:57,690 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDYzNywianRpIjoiMWM2MjBhMzMtMDcwMC00NGRkLTg5NDMtZjMxOTBkYzM3YTI1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDYzNywiZXhwIjoxNzY0NzcxNTM3fQ.woa-5VxJPntNeY1rtrpZRQQfjdSJnXJHLOPURsaUHdE'}}
+INFO - 2025-12-03 22:03:57,690 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"60859FFFD4e2C4Ab3E9B46FDCeDFa","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:03:57,690 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:03:57,691 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:03:57,691 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:03:57,691 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:03:57,691 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:03:57,691 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:03:57,691 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:03:57,695 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:03:57,697 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:06:09,718 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:06:09,720 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:06:09,720 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:06:09,720 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:06:09,720 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:06:09,720 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:06:09,721 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:06:09,721 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:06:09,727 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDc2OSwianRpIjoiNjM3NzYwYWMtN2EwMS00ZDJkLTg3ZGQtNmNlZmI5NmIzODUzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDc2OSwiZXhwIjoxNzY0NzcxNjY5fQ.vl2-kRzW4n7acxQFPxLEIwMmBKwdXp62JlG7jK2G8f8'}}
+INFO - 2025-12-03 22:06:09,728 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"AB4440ab166dDDc18a13acEB5Dd6e","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:06:09,728 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:06:09,728 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:06:09,728 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:06:09,728 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:06:09,728 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:06:09,728 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:06:09,728 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:06:09,732 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:06:09,737 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:06:09,738 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:06:09,738 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:06:09,738 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:06:09,738 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:06:09,738 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:06:09,738 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:06:09,743 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDc2OSwianRpIjoiMDhlYmE1NTMtNjEwMS00ZTZlLTg1ZDQtOWJhMDdmODAwYThhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDc2OSwiZXhwIjoxNzY0NzcxNjY5fQ.EqBZKYUf6AWSQGHprH_m1JjH9VxpLuYZ7b73pZiJPPc'}}
+INFO - 2025-12-03 22:06:09,743 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"cD93ef91E012dddc6BDbDA7883DD6","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:06:09,744 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:06:09,744 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:06:09,744 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:06:09,744 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:06:09,744 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:06:09,744 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:06:09,744 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:06:09,748 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:06:09,750 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:08:05,515 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:08:05,520 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:08:05,521 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:08:05,521 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:08:05,521 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:08:05,521 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:08:05,521 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:08:05,521 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:08:05,529 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDg4NSwianRpIjoiYzQwNmIxNTgtM2JmNS00OGFmLTllYmYtMzEzMTM0OWFkNzM4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDg4NSwiZXhwIjoxNzY0NzcxNzg1fQ.jrXNORRssRWJv3qZ3pTSylthDkynXfEDHg5xZ6e84Bs'}}
+INFO - 2025-12-03 22:08:05,529 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"7EEF0dC5f8CEDa83C8DCD8cbfbB36","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:08:05,529 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:08:05,529 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:08:05,530 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:08:05,530 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:08:05,530 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:08:05,530 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:08:05,530 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:08:05,534 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:08:05,541 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:08:05,541 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:08:05,541 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:08:05,541 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:08:05,541 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:08:05,542 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:08:05,542 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:08:05,547 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MDg4NSwianRpIjoiNWUxNGQ4Y2MtMzYyNC00NTFjLWE1YzctNTUyMGMwNjA5MjJmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MDg4NSwiZXhwIjoxNzY0NzcxNzg1fQ.ctgolOTsxBW4nLCSqkq4mqr46P3tyexrHEWf3j8SEwo'}}
+INFO - 2025-12-03 22:08:05,547 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"29BAbfbB0B3cACBDf6FEb7fD86d27","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:08:05,547 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:08:05,547 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:08:05,547 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:08:05,547 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:08:05,547 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:08:05,548 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:08:05,548 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:08:05,551 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:08:05,553 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:11:07,966 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:11:07,971 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:11:07,971 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:11:07,972 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:11:07,972 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:11:07,972 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:11:07,972 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:11:07,972 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:11:07,979 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTA2NywianRpIjoiYjdmYTdlZjMtNzZhMS00YTdhLTk1MTctOGViYTI2NDJjMTc2IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTA2NywiZXhwIjoxNzY0NzcxOTY3fQ.hgyC4PJeYiKDbYFl1cMojPBojZXlO6Zl8PstqztBGxE'}}
+INFO - 2025-12-03 22:11:07,979 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"143D651f63C194aBF896cDAf63bba","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:11:07,981 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:11:07,981 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:11:07,981 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:11:07,981 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:11:07,981 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:11:07,981 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:11:07,981 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:11:07,985 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:11:07,995 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:11:07,995 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:11:07,995 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:11:07,995 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:11:07,995 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:11:07,995 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:11:07,995 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:11:08,001 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTA2NywianRpIjoiN2QzYmJjZGItNzExOS00MDkzLWI0NjEtYTRmZDY3YTMyYjk3IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTA2NywiZXhwIjoxNzY0NzcxOTY3fQ.3jiOo7i9Y-m_uwZKFgiDMH4fKabGZ5NGDPJ0mS4dmdU'}}
+INFO - 2025-12-03 22:11:08,001 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"Dde28dbd21E70d3780127cF522df7","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:11:08,003 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:11:08,003 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:11:08,003 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:11:08,003 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:11:08,003 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:11:08,003 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:11:08,003 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:11:08,007 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:11:08,009 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:17:26,641 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:17:26,646 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:17:26,646 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:17:26,646 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:17:26,646 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:17:26,646 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:17:26,646 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:17:26,646 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:17:26,655 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTQ0NiwianRpIjoiNjNlY2VkNjEtZDdhNS00MzAyLWI1MTUtNGUwNTYzNDg3MGI0IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTQ0NiwiZXhwIjoxNzY0NzcyMzQ2fQ.QgNAWt7DZj8nkpPDdfmbVXILKnSXFaT9Gk-AzzC1Kl0'}}
+INFO - 2025-12-03 22:17:26,655 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"dBeE6C1dC8D58F93dDd62bCe7bCeB","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:17:26,656 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:17:26,656 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:17:26,656 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:17:26,656 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:17:26,656 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:17:26,657 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:17:26,657 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:17:26,661 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:17:26,668 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:17:26,669 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:17:26,669 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:17:26,669 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:17:26,669 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:17:26,669 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:17:26,669 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:17:26,675 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTQ0NiwianRpIjoiMzUxYjM5YWMtNGU3NC00MDY2LWJmYjItZDJiYTc1M2Y2NjJhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTQ0NiwiZXhwIjoxNzY0NzcyMzQ2fQ.L-PcN3VbIATz8-9ZsFNEGC_UIqbQh1JqSQwCKOsnkSA'}}
+INFO - 2025-12-03 22:17:26,676 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"b2e005AEdbE319Ef8b4EDCaca4B6b","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:17:26,677 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:17:26,677 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:17:26,677 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:17:26,677 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名或密码错误校验
+INFO - 2025-12-03 22:17:26,677 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:17:26,677 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:17:26,677 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test02', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:17:26,682 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"msg":"登录失败,用户名或密码错误","msg_code":9001,"token":null,"userId":null}
+
+INFO - 2025-12-03 22:17:26,684 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:18:22,991 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:18:22,996 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:18:22,997 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:18:22,997 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:18:22,997 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:18:22,997 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:18:22,997 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:18:22,997 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:18:23,004 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTUwMywianRpIjoiMjhiZWNlOTktODk5Yi00NjIwLWI1MmItZjRjMGI4MGFkNDY3IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTUwMywiZXhwIjoxNzY0NzcyNDAzfQ.MjD1fI9VxZEJ8KJUdjWiQtPoRswWIrQCoW0cyzBCnoY'}}
+INFO - 2025-12-03 22:18:23,005 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"dF97b9E875BDfB4Fbf7cd70Bcf9CF","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:18:23,013 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:18:23,013 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:18:23,014 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:18:23,014 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:18:23,014 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:18:23,014 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:18:23,014 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:18:23,020 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTUwMywianRpIjoiZWRiMTdhZWItNTdhNi00ZjYzLTg1NWYtM2RkN2VmNGRjMTFmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTUwMywiZXhwIjoxNzY0NzcyNDAzfQ.I_5Bm1EcskXZXwZXraX3aO9Q7ct9Fs7dXnwviQahJxI'}}
+INFO - 2025-12-03 22:18:23,020 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"1D94EC466D3741A18eE77136AafAA","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:18:23,022 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:20:31,999 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:20:32,004 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:20:32,005 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:20:32,005 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:20:32,005 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:20:32,005 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:20:32,005 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:20:32,005 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:20:32,012 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTYzMiwianRpIjoiOGQyY2I2ZDgtYTJlMi00MmY3LTkzY2YtNjM5Y2EyYWJmNGI1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTYzMiwiZXhwIjoxNzY0NzcyNTMyfQ.jZM-YNYeGJ_wcPEPM5MojCbhqKA0vKwdTaY5MfMK6dk'}}
+INFO - 2025-12-03 22:20:32,013 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"2EF48A23b0C576Fa2B9c49ac9e38B","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:20:32,020 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:20:32,020 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:20:32,020 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:20:32,020 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:20:32,020 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:20:32,020 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:20:32,020 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:20:32,026 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTYzMiwianRpIjoiZWIxYzM3NDEtY2I3OS00ZGQxLTllYmItM2ExYjFhY2I1YzQ5IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTYzMiwiZXhwIjoxNzY0NzcyNTMyfQ.rIeB3vFjaZjMP37diqVP--BhgdPrYT09sCCAc_M0J8E'}}
+INFO - 2025-12-03 22:20:32,026 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"646a8D66Ab1aa55C1376df592dFfE","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:20:32,028 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:25:45,792 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:25:45,797 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:25:45,797 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:25:45,797 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:25:45,798 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:25:45,798 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:25:45,798 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:25:45,798 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:25:45,807 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTk0NSwianRpIjoiMDlhZWI1ZGQtMTdlOC00M2RhLTlkNmMtMWI1ZDdkYjE5NGZiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTk0NSwiZXhwIjoxNzY0NzcyODQ1fQ.pHh1IP9hw6aprTZJvZRhhqvE50sXYkDoVzBZntJcPIQ'}}
+INFO - 2025-12-03 22:25:45,808 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"f36fA5ba4bcaC348B490B1E3236Ca","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:25:45,816 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:25:45,816 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:25:45,816 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:25:45,816 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:25:45,816 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:25:45,816 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:25:45,817 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:25:45,826 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTk0NSwianRpIjoiYmIwMzFkODEtNDcyYi00YWY5LTljMWUtYzkxMWU5YWZmOGY5IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTk0NSwiZXhwIjoxNzY0NzcyODQ1fQ.mA0Ev21pHZ15sPeO4-EJ0IC0l23q-xrKCRmMW2eiKvc'}}
+INFO - 2025-12-03 22:25:45,826 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"eee5a8e29ddDE8e19aC0eF4dc83B6","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:25:45,828 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:25:59,814 - conftest.py:15 -[conftest:fixture_test] - ----------接口测试开始----------
+INFO - 2025-12-03 22:25:59,821 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:25:59,821 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:25:59,822 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:25:59,822 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:25:59,822 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:25:59,822 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:25:59,822 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:25:59,832 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTk1OSwianRpIjoiMWI2ZjJmMDMtNjNlNi00MjYxLWE4ZmMtYmRiYWI4ZWNjMmYyIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTk1OSwiZXhwIjoxNzY0NzcyODU5fQ.Z6_6m1NItVkIK_GSiOoFHKUULTDBvR4Z4ZxJXJNiFYY'}}
+INFO - 2025-12-03 22:25:59,832 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"34C2FdA245ec769Dd1D8B24E78634","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:25:59,841 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:25:59,841 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:25:59,842 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:25:59,842 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:25:59,842 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:25:59,842 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:25:59,842 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:25:59,848 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MTk1OSwianRpIjoiMmUyMDE1OGYtYTM5ZC00ZjEyLThkZDUtM2IwNWExYTVkNmFlIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MTk1OSwiZXhwIjoxNzY0NzcyODU5fQ.ff4fpVUMadZZu36Tp35aryyuyapqYZ8QSqZyqvUDfG0'}}
+INFO - 2025-12-03 22:25:59,848 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"30418aBe8b2a2Be964BffdC4a170F","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 22:25:59,850 - conftest.py:17 -[conftest:fixture_test] - ----------接口测试结束----------
+INFO - 2025-12-03 22:34:25,682 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 22:34:25,682 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 22:34:25,682 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 22:34:25,682 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 22:34:25,682 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 22:34:25,682 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 22:34:25,682 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 22:34:25,690 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3MjQ2NSwianRpIjoiMzQ1ODE3NDAtZWVjZi00YmJhLWFhZDUtYmJhNmQyNGRmN2U4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3MjQ2NSwiZXhwIjoxNzY0NzczMzY1fQ.eQcHUvM_HLrw9FoTr_6cKHIK3tIOPBTYaa9c8abVMTs'}}
+INFO - 2025-12-03 22:34:25,690 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"5A7e4AdEDc8b8A179dC532CaEd4aD","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:28:54,317 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:28:54,317 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:28:54,317 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:28:54,318 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:28:54,318 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:28:54,318 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:28:54,318 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:28:54,327 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NTczNCwianRpIjoiZDg3NDdhNGQtN2Q1ZS00OTQwLWI3YmYtZGYzMGRkNDBiYTQ3IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NTczNCwiZXhwIjoxNzY0Nzc2NjM0fQ.Kx1M9V9MvZ-yzge2cNUwYu-WWIQUSDZ0IfBctkHqyWw'}}
+INFO - 2025-12-03 23:28:54,327 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"66dEa7EF9CdaeDc4e61aFB2AA5ba2","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:31:13,359 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:31:13,359 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:31:13,359 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:31:13,359 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:31:13,359 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:31:13,359 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:31:13,360 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:31:13,367 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NTg3MywianRpIjoiOTY1NzU3MjYtY2QxYi00NTcyLWIwMDgtNDZkYmFhYjFjNjk0IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NTg3MywiZXhwIjoxNzY0Nzc2NzczfQ.tM8QvLTzaRCzixaCRj33eERP2tcQ_an8JHvgTFd6WuM'}}
+INFO - 2025-12-03 23:31:13,367 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"496880afE4F386Ca8aFAFac6A19a3","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:31:51,083 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:31:51,084 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:31:51,084 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:31:51,084 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:31:51,084 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:31:51,084 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:31:51,084 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:31:51,091 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NTkxMSwianRpIjoiNTliOWJlMWItOTVkYy00MjkwLTgzNmEtNTRiOTQzOTI5YTU4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NTkxMSwiZXhwIjoxNzY0Nzc2ODExfQ.uO74Vn1-T-aWpvVIljgwkmm1vYgMlLzRcRzq0g-syX0'}}
+INFO - 2025-12-03 23:31:51,091 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"b2b210b5deCC26DED36FcDf2ad880","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:31:55,300 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:31:55,300 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:31:55,300 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:31:55,300 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:31:55,300 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:31:55,300 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:31:55,300 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:31:55,307 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NTkxNSwianRpIjoiZWUxMGQzNDQtYjAzMS00ZWE2LWI5ZDgtODA1OGZhMDg5OWFjIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NTkxNSwiZXhwIjoxNzY0Nzc2ODE1fQ._eHu1ZZ5O-JaYhKk4LHuclzBjoIhhM-_t8q1zp6pwqU'}}
+INFO - 2025-12-03 23:31:55,308 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"52ebDB54BfBAc1d64d277860dbA3C","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:35:31,762 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:35:31,762 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:35:31,762 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:35:31,762 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:35:31,762 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:35:31,762 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:35:31,762 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:35:31,771 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NjEzMSwianRpIjoiMmM2ZTJhN2QtOThlOC00NGUzLWFiNTQtNWRkMjBmMzhlNTVhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NjEzMSwiZXhwIjoxNzY0Nzc3MDMxfQ.BtNoLQ3FQlin6Zpzqak9auH21Ofg6LO_bp3o2vcFo5Y'}}
+INFO - 2025-12-03 23:35:31,771 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"caCF78777Df7382f5DD4838EFfcaC","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:36:50,048 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:36:50,048 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:36:50,048 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:36:50,048 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:36:50,048 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:36:50,048 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:36:50,049 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:36:50,057 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NjIxMCwianRpIjoiOGM0N2I1NTItZDY2OC00OTQ3LTk1MzctODIyMjc1ZGMwN2IyIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NjIxMCwiZXhwIjoxNzY0Nzc3MTEwfQ.muTJfSlEZCugVED6p3I_BEUjDvnClZjr-mHQ-ItpSno'}}
+INFO - 2025-12-03 23:36:50,057 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"eF7Da54E2DBd77FCB020a1401BA77","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:36:50,057 - apiutil.py:124 -[apiutil:extract_data] - 正则表达式提取到的参数：{'token': 'eF7Da54E2DBd77FCB020a1401BA77'}
+INFO - 2025-12-03 23:37:38,008 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:37:38,009 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:37:38,009 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:37:38,009 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:37:38,009 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:37:38,009 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:37:38,009 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:37:38,015 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NjI1OCwianRpIjoiZDkyMmE3MTAtNmRmYy00ZjFhLTkyMTEtZjA5Y2NjZWQzNmE4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NjI1OCwiZXhwIjoxNzY0Nzc3MTU4fQ.ilXMxv5s-BrP7VYNS22Sv8vmuoBItUkBbAqE2Vx5uxg'}}
+INFO - 2025-12-03 23:37:38,017 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"2cE3ceeFF67Aec49ced4FFB4B49B3","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:37:38,017 - apiutil.py:124 -[apiutil:extract_data] - 正则表达式提取到的参数：{'token': '2cE3ceeFF67Aec49ced4FFB4B49B3'}
+INFO - 2025-12-03 23:38:37,062 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:38:37,062 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:38:37,062 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:38:37,062 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:38:37,062 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:38:37,062 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:38:37,062 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:38:37,073 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NjMxNywianRpIjoiNGI1NWI0NzgtM2I1OS00NmYzLWEyYmQtMzUyNDJjMjI2YjlhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NjMxNywiZXhwIjoxNzY0Nzc3MjE3fQ.cmmPJo4L0TmGaesERkEhKh0KwJGazR6wMnpfdpw4wAg'}}
+INFO - 2025-12-03 23:38:37,073 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"CCeeae0BDCaE97f7f6679c9c6bfBd","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:39:15,800 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:39:15,800 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:39:15,800 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:39:15,800 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:39:15,800 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:39:15,801 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:39:15,801 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:39:15,807 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NjM1NSwianRpIjoiMDM0ZTE5OTItMjAyZi00ZjJlLTkyYWMtYTUwMzQ2MGIxM2IzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NjM1NSwiZXhwIjoxNzY0Nzc3MjU1fQ.5EMB730PYGkpS_u1JNUX4C6X7_mtivpr2TUzvzzuAsE'}}
+INFO - 2025-12-03 23:39:15,808 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"4BB1C34AEe1e0e105f0d4aAD70B76","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:40:09,803 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:40:09,803 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:40:09,803 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:40:09,803 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:40:09,803 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:40:09,803 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:40:09,803 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:40:09,810 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NjQwOSwianRpIjoiODdjZWQ3ZjAtNDZmOS00MzM1LTgzZmYtZGE3YmYxOWMzNTIxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NjQwOSwiZXhwIjoxNzY0Nzc3MzA5fQ.K9dWICe7NoK4SNmmAwvm84_j9_iMx_IMilezqthaR14'}}
+INFO - 2025-12-03 23:40:09,810 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"B1a29Cb6b64dABeBcd7c3e2b70F08","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:45:18,958 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:45:18,959 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:45:18,959 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:45:18,959 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:45:18,959 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:45:18,959 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:45:18,959 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:45:18,969 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NjcxOCwianRpIjoiNTgzNTU5ZDEtNmE4Mi00ZmI5LTg4ODItZmI4NjUwODk0YzQxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NjcxOCwiZXhwIjoxNzY0Nzc3NjE4fQ.J43bEhxapM4NlYMCfj66Nj9XJHrffitnzCdimvaRN9g'}}
+INFO - 2025-12-03 23:45:18,969 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"0Ba0bf3B7eB68A79bc23d37bAaFaB","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:45:26,673 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:45:26,673 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:45:26,673 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:45:26,673 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:45:26,673 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:45:26,673 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:45:26,673 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:45:26,682 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NjcyNiwianRpIjoiMzM1OWYwMzgtNDI4MS00NTU0LWFmZGEtMWY1NzUyY2ViOWZmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NjcyNiwiZXhwIjoxNzY0Nzc3NjI2fQ.sIh8sSQ0ykAyvZ8EKQ1LpMGZcZELT36exVnOfLq0aXM'}}
+INFO - 2025-12-03 23:45:26,683 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"281616EDD7F9a1c6c6e5C05A952EA","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:45:50,133 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:45:50,134 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:45:50,134 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:45:50,134 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:45:50,134 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:45:50,134 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:45:50,134 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:45:50,143 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3Njc1MCwianRpIjoiYmE3ZTg0NzctYzYxMi00MjQ1LWFiZTItM2JiZGE4OTNlNjAxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3Njc1MCwiZXhwIjoxNzY0Nzc3NjUwfQ.ucIdlkzkXjoWT6KYGH5n00J0qcachTSm6RMmEJxpVHs'}}
+INFO - 2025-12-03 23:45:50,143 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"Fba7543874d1EeDaB1d19be72163A","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:45:59,782 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:45:59,782 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:45:59,782 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:45:59,782 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:45:59,782 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:45:59,782 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:45:59,782 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:45:59,792 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3Njc1OSwianRpIjoiNDViYmU5ZmMtMWNlMS00MDcxLWE4N2ItMDYwMmE0MmFhZmMxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3Njc1OSwiZXhwIjoxNzY0Nzc3NjU5fQ.GnFzzjOtrj7mbCR3wE2Qu8sPfiQtsCmpbvE_ClFXYgU'}}
+INFO - 2025-12-03 23:45:59,792 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"Afb37D189Ce9166F37E80265Bf5DF","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:46:13,166 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:46:13,167 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:46:13,167 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:46:13,167 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:46:13,167 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:46:13,167 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:46:13,167 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:46:13,176 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3Njc3MywianRpIjoiMGJhYzk4YzYtODk2Yy00YjdlLTkxYzgtYzJjNGZhY2ZjY2IxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3Njc3MywiZXhwIjoxNzY0Nzc3NjczfQ.GV3XrOtlYkRBgyPLxpee8AGpsCRzGwbvPEe5eVQ-rDE'}}
+INFO - 2025-12-03 23:46:13,176 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"fEc771BE1dF1cbCd52CAE9f1BF24A","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:47:48,621 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:47:48,622 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:47:48,622 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:47:48,622 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:47:48,622 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:47:48,622 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:47:48,622 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:47:48,632 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3Njg2OCwianRpIjoiMWM5MTY2OTctNWFiZS00Y2ZiLTk3OTQtZTQ3OWZhMDlmZjhlIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3Njg2OCwiZXhwIjoxNzY0Nzc3NzY4fQ.y4W-n56vE8MjjCkJ40TicX1zTU-0F9YUHBkMc0QF6pU'}}
+INFO - 2025-12-03 23:47:48,632 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"e2dE2b6d0c08EE7cDD607a24Bb2f7","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:48:17,041 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:48:17,041 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:48:17,041 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:48:17,041 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:48:17,041 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:48:17,042 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:48:17,042 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:48:17,051 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3Njg5NywianRpIjoiNmZiNTA5YzItZjIwNi00YzM0LWIwYWUtZWNjMzVmNWY5Y2I3IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3Njg5NywiZXhwIjoxNzY0Nzc3Nzk3fQ.B5W_bw_r8AcSeTb-9YEGT7soC9FpwQ8JfoQp55WnD7w'}}
+INFO - 2025-12-03 23:48:17,051 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"7C6fABDeD0db9bc9f5f7b5e81c39c","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:48:50,031 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:48:50,032 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:48:50,032 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:48:50,032 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:48:50,032 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:48:50,032 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:48:50,032 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:48:50,041 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NjkzMCwianRpIjoiYmE1YTI2YTAtODMyMi00ZDcyLWJlNDItYTJiNTU3NzA3ZDY1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NjkzMCwiZXhwIjoxNzY0Nzc3ODMwfQ.H94tr6XGL-PDeWYVOWmzr79J3DhN7VvTDBJVvclekvk'}}
+INFO - 2025-12-03 23:48:50,042 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"B42904afdB5ED7dEaFb1C52fcFa6C","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:49:00,289 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:49:00,289 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:49:00,289 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:49:00,290 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:49:00,290 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:49:00,290 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:49:00,290 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:49:00,298 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3Njk0MCwianRpIjoiMDI5OTM2MjItN2YwYy00MmU1LWJjMzYtYjA5NjViOGNiMDQ5IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3Njk0MCwiZXhwIjoxNzY0Nzc3ODQwfQ.r-G6d93lyQ4M6aVc-PlS6ID5ICByDn_ae5aJvz4gfCg'}}
+INFO - 2025-12-03 23:49:00,299 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"dA9f8Db1c2F1aEbb5b0aACE6062Aa","userId":"4428787472882899493"}
+
+INFO - 2025-12-03 23:51:04,678 - sendRequests.py:53 -[sendRequests:run_main] - 接口名称：用户登录
+INFO - 2025-12-03 23:51:04,678 - sendRequests.py:54 -[sendRequests:run_main] - 接口请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-12-03 23:51:04,678 - sendRequests.py:55 -[sendRequests:run_main] - 请求方法：post
+INFO - 2025-12-03 23:51:04,679 - sendRequests.py:56 -[sendRequests:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-12-03 23:51:04,679 - sendRequests.py:57 -[sendRequests:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-12-03 23:51:04,679 - sendRequests.py:58 -[sendRequests:run_main] - cookies：{}
+INFO - 2025-12-03 23:51:04,679 - sendRequests.py:62 -[sendRequests:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-12-03 23:51:04,689 - sendRequests.py:28 -[sendRequests:send_request] - cookie:{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NDc3NzA2NCwianRpIjoiMTYyNmQyODAtMmMwZi00NDVmLTljNDItODMwNmJlZWQwNWRmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2NDc3NzA2NCwiZXhwIjoxNzY0Nzc3OTY0fQ.tildk4gSI4nffOkDIfCP_csxwS9oUNQLDtgBNaxeGp0'}}
+INFO - 2025-12-03 23:51:04,689 - sendRequests.py:29 -[sendRequests:send_request] - 接口的实际返回信息：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"4140913758110176843","token":"9d0b9b6B1b40CA42D0D6FC42635BA","userId":"4428787472882899493"}
+

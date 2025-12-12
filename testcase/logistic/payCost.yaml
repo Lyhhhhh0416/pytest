@@ -1,0 +1,18 @@
+- baseInfo:
+    api_name: 获取应付对账单详情及运费
+    url: /api/order/pc/cost/payCost/page
+    method: post
+    header:
+      Content-Type: application/json;charset=UTF-8
+    cookies:
+      ${get_extract_data(access_token_cookie)}
+  testCase:
+    - case_name: 获取应付对账单详情及运费
+      json:
+        current: 1,
+        size: 200,
+        dataType: 1,
+        costBillId: DZ49696155887125490326557131668
+      validation:
+        - contains: {"message": "操作成功"}
+

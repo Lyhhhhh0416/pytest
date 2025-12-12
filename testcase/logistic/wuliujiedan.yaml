@@ -1,0 +1,17 @@
+- baseInfo:
+    api_name: 物流公司接单
+    url: /api/order/pc/order/trans/receive
+    method: post
+    header:
+      Content-Type: application/json;charset=UTF-8
+    cookies:
+      ${get_extract_data(access_token_cookie)}
+  testCase:
+    - case_name: 物流公司接单
+      json:
+        orderId: ${get_extract_data(orderId)}
+        orgId: '4140913758110176843'
+      validation:
+        - contains: {"message": "操作成功"}
+      extract:
+       logisticsOrderId: $.data.logistics_id

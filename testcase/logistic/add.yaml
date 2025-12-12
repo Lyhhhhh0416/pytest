@@ -1,0 +1,41 @@
+- baseInfo:
+    api_name: 添加承运商
+    url: /api/user/pc/carrier/carrier/add
+    method: post
+    header:
+      Content-Type: application/json;charset=UTF-8
+    cookies:
+      ${get_extract_data(access_token_cookie)}
+  testCase:
+    - case_name: 添加承运商
+      json:
+        bizVehicleType: 2,
+        password: 202cb962ac59075b964b07152d234b70,
+        carrierName: 第二车队,
+        creditIdentifier: 91530425MA6Q6UM9XF,
+        belong: 1,
+        legalPerson: 张三,
+        bizLicenseValidUtil: 2027-07-30 00:00:00,
+        address: 西直门,
+        transLicenseValidUtil: 2025-07-19 00:00:00,
+        bizScope: 运输,
+        transLicenseNum: JH789DFG3578032,
+        carrierAlias: 二车队,
+        carrierType: 1,
+        contactName: 李四,
+        contactTel: 13800000000,
+        contactEmail: 2569433010@qq.com,
+        type: 2,
+        registeredFund: 500,
+        transportType: BCZY001,
+        cooperateYears: 15,
+        provinceName: 北京市,
+        cityCode: 110099,
+        cityName: 北京市,
+        countyCode: 110108,
+        countyName: 海淀区,
+        vehicleProvinceCode: 110000,
+        vehicleCityCode: 110099,
+        vehicleCountyCode: 110108
+      validation:
+        - contains: {message: "操作成功"}

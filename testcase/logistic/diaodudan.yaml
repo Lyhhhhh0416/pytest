@@ -1,0 +1,14 @@
+- baseInfo:
+    api_name: 获取调度单详情
+    url: /api/order/pc/scheduleDetail/info
+    method: post
+    header:
+      Content-Type: application/json;charset=UTF-8
+    cookies:
+      ${get_extract_data(access_token_cookie)}
+  testCase:
+    - case_name: 获取调度单详情
+      json:
+        scheduleNo: ${get_extract_data(scheduleNo)}
+      validation:
+        - contains: {message: "操作成功"}

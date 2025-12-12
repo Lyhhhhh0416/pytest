@@ -1,0 +1,19 @@
+- baseInfo:
+    api_name: 删除承运商
+    url: /api/user/pc/carrier/carrier/delete
+    method: post
+    header:
+      Content-Type: application/json;charset=UTF-8
+    cookies:
+      ${get_extract_data(access_token_cookie)}
+  testCase:
+    - case_name: 删除承运商
+      json:
+        carrierId: 1666722201231867906,
+        current: 1,
+        size: 20,
+        status: 1,
+        timeTyp": 0
+
+      validation:
+        - contains: {message: "操作成功"}
